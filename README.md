@@ -35,7 +35,7 @@ Minimal HTML only where Markdown is limited.
 
 Interdisciplinary background spanning **law, economics, and finance**, with professional experience in **project finance**, **M&A**, and **debt restructuring** for corporate transactions and infrastructure regulation in Brazil for local and international clients.
 
-Research- and execution-oriented profile with emphasis on **empirical methods**, **identification strategies**, and **AI-assisted analytics** applied to finance and legal contexts.
+Research and execution oriented profile with emphasis on **empirical methods**, **identification strategies**, and **AI-augmented analytics** applied to economics, finance and legal contexts.
 
 ---
 
